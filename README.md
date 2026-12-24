@@ -10,6 +10,14 @@
 
 An elegant A4 CV for hotel and restaurant managers, general managers and head chefs. A centred header with a fine ornament, a short profile, experience, a Venues table (venue, size, rating, role), awards, education, certifications and skills. Champagne gold-brown on warm black, a classic display serif with light sans text, single column, no photo.
 
+## Who this is for
+
+An elegant A4 CV for hotel and restaurant managers, general managers and head chefs.
+
+## Keywords
+
+Maison resume template, Maison resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
